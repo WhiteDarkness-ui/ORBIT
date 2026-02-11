@@ -40,4 +40,58 @@ body {
   flex: 1;
   display: flex;
   overflow: hidden;
+  gap: 0;
+}
+
+.app-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 15px;
+  width: 420px;
+  overflow-y: auto;
+  background: rgba(10, 14, 39, 0.5);
+  border-left: 1px solid rgba(102, 126, 234, 0.2);
+}
+
+/* Scrollbar styling */
+.app-sidebar::-webkit-scrollbar {
+  width: 8px;
+}
+
+.app-sidebar::-webkit-scrollbar-track {
+  background: rgba(102, 126, 234, 0.1);
+}
+
+.app-sidebar::-webkit-scrollbar-thumb {
+  background: rgba(102, 126, 234, 0.4);
+  border-radius: 4px;
+}
+
+.app-sidebar::-webkit-scrollbar-thumb:hover {
+  background: rgba(102, 126, 234, 0.6);
+}
+
+@media (max-width: 1024px) {
+  .app-sidebar {
+    width: 350px;
+  }
+}
+
+@media (max-width: 768px) {
+  .app-header h1 {
+    font-size: 1.8rem;
+  }
+
+  .app-main {
+    flex-direction: column;
+  }
+
+  .app-sidebar {
+    width: 100%;
+    height: auto;
+    max-height: 40vh;
+    border-left: none;
+    border-top: 1px solid rgba(102, 126, 234, 0.2);
+  }
 }

@@ -1,6 +1,8 @@
 import { useEffect, useRef } from 'react'
 import './App.css'
 import EarthVisualization from './components/EarthVisualization'
+import DebrisStats from './components/DebrisStats'
+import AIAnalysis from './components/AIAnalysis'
 
 function App() {
   return (
@@ -11,6 +13,10 @@ function App() {
       </header>
       <main className="app-main">
         <EarthVisualization />
+        <aside className="app-sidebar">
+          <DebrisStats />
+          <AIAnalysis />
+        </aside>
       </main>
     </div>
   )
